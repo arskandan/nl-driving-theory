@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Priority-road diamond on blue: 108dp adaptive canvas, safe zone 66dp -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M54,22 L86,54 L54,86 L22,54 Z" />
+    <path android:fillColor="#FF222222" android:pathData="M54,25.5 L82.5,54 L54,82.5 L25.5,54 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M54,28 L80,54 L54,80 L28,54 Z" />
+    <path android:fillColor="#FFF5B800" android:pathData="M54,37 L71,54 L54,71 L37,54 Z" />
+</vector>

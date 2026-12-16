@@ -1,0 +1,600 @@
+[
+ {
+  "id": "p1",
+  "title": "Unmarked crossroads",
+  "kind": "cross",
+  "arms": {
+   "N": {
+    "mark": "none"
+   },
+   "E": {
+    "mark": "none"
+   },
+   "S": {
+    "mark": "none"
+   },
+   "W": {
+    "mark": "none"
+   }
+  },
+  "tram": null,
+  "vehicles": [
+   {
+    "label": "A",
+    "type": "me",
+    "from": "S",
+    "to": "N"
+   },
+   {
+    "label": "B",
+    "type": "car",
+    "from": "E",
+    "to": "W"
+   }
+  ],
+  "order": [
+   "B",
+   "A"
+  ],
+  "explain": "No signs or markings, so traffic from the right goes first. B comes from your right."
+ },
+ {
+  "id": "p2",
+  "title": "Unmarked crossroads",
+  "kind": "cross",
+  "arms": {
+   "N": {
+    "mark": "none"
+   },
+   "E": {
+    "mark": "none"
+   },
+   "S": {
+    "mark": "none"
+   },
+   "W": {
+    "mark": "none"
+   }
+  },
+  "tram": null,
+  "vehicles": [
+   {
+    "label": "A",
+    "type": "me",
+    "from": "S",
+    "to": "N"
+   },
+   {
+    "label": "B",
+    "type": "car",
+    "from": "W",
+    "to": "E"
+   }
+  ],
+  "order": [
+   "A",
+   "B"
+  ],
+  "explain": "You come from B's right, so B must let you go first."
+ },
+ {
+  "id": "p3",
+  "title": "Three cars, no signs",
+  "kind": "cross",
+  "arms": {
+   "N": {
+    "mark": "none"
+   },
+   "E": {
+    "mark": "none"
+   },
+   "S": {
+    "mark": "none"
+   },
+   "W": {
+    "mark": "none"
+   }
+  },
+  "tram": null,
+  "vehicles": [
+   {
+    "label": "A",
+    "type": "me",
+    "from": "S",
+    "to": "N"
+   },
+   {
+    "label": "B",
+    "type": "car",
+    "from": "E",
+    "to": "W"
+   },
+   {
+    "label": "C",
+    "type": "car",
+    "from": "N",
+    "to": "S"
+   }
+  ],
+  "order": [
+   "C",
+   "B",
+   "A"
+  ],
+  "explain": "C has nobody on its right, so C goes first. B only had to wait for C. You wait for B, who is on your right."
+ },
+ {
+  "id": "p4",
+  "title": "Cyclist from the right",
+  "kind": "cross",
+  "arms": {
+   "N": {
+    "mark": "none"
+   },
+   "E": {
+    "mark": "none"
+   },
+   "S": {
+    "mark": "none"
+   },
+   "W": {
+    "mark": "none"
+   }
+  },
+  "tram": null,
+  "vehicles": [
+   {
+    "label": "A",
+    "type": "me",
+    "from": "S",
+    "to": "N"
+   },
+   {
+    "label": "B",
+    "type": "bike",
+    "from": "E",
+    "to": "W"
+   }
+  ],
+  "order": [
+   "B",
+   "A"
+  ],
+  "explain": "A cyclist is a driver too: at an unmarked junction the cyclist from the right goes first."
+ },
+ {
+  "id": "p6",
+  "title": "Tram at an equal junction",
+  "kind": "cross",
+  "arms": {
+   "N": {
+    "mark": "none"
+   },
+   "E": {
+    "mark": "none"
+   },
+   "S": {
+    "mark": "none"
+   },
+   "W": {
+    "mark": "none"
+   }
+  },
+  "tram": "EW",
+  "vehicles": [
+   {
+    "label": "A",
+    "type": "me",
+    "from": "S",
+    "to": "N"
+   },
+   {
+    "label": "T",
+    "type": "tram",
+    "from": "W",
+    "to": "E"
+   }
+  ],
+  "order": [
+   "T",
+   "A"
+  ],
+  "explain": "At a junction of equal roads, trams go first, even when they come from the left."
+ },
+ {
+  "id": "p7",
+  "title": "You are on the priority road",
+  "kind": "cross",
+  "arms": {
+   "N": {
+    "mark": "priority"
+   },
+   "S": {
+    "mark": "priority"
+   },
+   "E": {
+    "mark": "giveway"
+   },
+   "W": {
+    "mark": "giveway"
+   }
+  },
+  "tram": null,
+  "vehicles": [
+   {
+    "label": "A",
+    "type": "me",
+    "from": "S",
+    "to": "N"
+   },
+   {
+    "label": "B",
+    "type": "car",
+    "from": "E",
+    "to": "W"
+   }
+  ],
+  "order": [
+   "A",
+   "B"
+  ],
+  "explain": "The yellow diamond and shark teeth decide: B must give way, even though B comes from your right."
+ },
+ {
+  "id": "p8",
+  "title": "Leaving a side road",
+  "kind": "cross",
+  "arms": {
+   "N": {
+    "mark": "priority"
+   },
+   "S": {
+    "mark": "priority"
+   },
+   "E": {
+    "mark": "giveway"
+   },
+   "W": {
+    "mark": "giveway"
+   }
+  },
+  "tram": null,
+  "vehicles": [
+   {
+    "label": "A",
+    "type": "me",
+    "from": "W",
+    "to": "E"
+   },
+   {
+    "label": "B",
+    "type": "car",
+    "from": "S",
+    "to": "W"
+   }
+  ],
+  "order": [
+   "B",
+   "A"
+  ],
+  "explain": "B is on the priority road and turns left into your road. You have shark teeth, so B goes first."
+ },
+ {
+  "id": "p9",
+  "title": "Turning left with oncoming traffic",
+  "kind": "cross",
+  "arms": {
+   "N": {
+    "mark": "none"
+   },
+   "E": {
+    "mark": "none"
+   },
+   "S": {
+    "mark": "none"
+   },
+   "W": {
+    "mark": "none"
+   }
+  },
+  "tram": null,
+  "vehicles": [
+   {
+    "label": "A",
+    "type": "me",
+    "from": "S",
+    "to": "W"
+   },
+   {
+    "label": "B",
+    "type": "car",
+    "from": "N",
+    "to": "S"
+   }
+  ],
+  "order": [
+   "B",
+   "A"
+  ],
+  "explain": "You and B are on the same road. When turning, you let traffic that keeps going straight on that road pass first."
+ },
+ {
+  "id": "p10",
+  "title": "Both turning into the same road",
+  "kind": "cross",
+  "arms": {
+   "N": {
+    "mark": "none"
+   },
+   "E": {
+    "mark": "none"
+   },
+   "S": {
+    "mark": "none"
+   },
+   "W": {
+    "mark": "none"
+   }
+  },
+  "tram": null,
+  "vehicles": [
+   {
+    "label": "A",
+    "type": "me",
+    "from": "S",
+    "to": "E"
+   },
+   {
+    "label": "B",
+    "type": "car",
+    "from": "N",
+    "to": "E"
+   }
+  ],
+  "order": [
+   "A",
+   "B"
+  ],
+  "explain": "Both of you enter the same road. The driver turning right (the short turn) goes first, so you go before B."
+ },
+ {
+  "id": "p11",
+  "title": "Turning right past a cyclist",
+  "kind": "cross",
+  "arms": {
+   "N": {
+    "mark": "none"
+   },
+   "E": {
+    "mark": "none"
+   },
+   "S": {
+    "mark": "none"
+   },
+   "W": {
+    "mark": "none"
+   }
+  },
+  "tram": null,
+  "vehicles": [
+   {
+    "label": "A",
+    "type": "me",
+    "from": "S",
+    "to": "E"
+   },
+   {
+    "label": "B",
+    "type": "bike",
+    "from": "S",
+    "to": "N"
+   }
+  ],
+  "order": [
+   "B",
+   "A"
+  ],
+  "explain": "The cyclist rides beside you on the same road and goes straight on. You turn, so the cyclist goes first. Check your blind spot!"
+ },
+ {
+  "id": "p12",
+  "title": "Three-way puzzle",
+  "kind": "cross",
+  "arms": {
+   "N": {
+    "mark": "none"
+   },
+   "E": {
+    "mark": "none"
+   },
+   "S": {
+    "mark": "none"
+   },
+   "W": {
+    "mark": "none"
+   }
+  },
+  "tram": null,
+  "vehicles": [
+   {
+    "label": "A",
+    "type": "me",
+    "from": "S",
+    "to": "W"
+   },
+   {
+    "label": "B",
+    "type": "car",
+    "from": "N",
+    "to": "S"
+   },
+   {
+    "label": "C",
+    "type": "car",
+    "from": "E",
+    "to": "W"
+   }
+  ],
+  "order": [
+   "B",
+   "C",
+   "A"
+  ],
+  "explain": "B has nobody on its right and goes straight, so B is first. C only waits for B (on C's right). You wait for C (on your right) and for oncoming B."
+ },
+ {
+  "id": "p13",
+  "title": "Pedestrians at a zebra",
+  "kind": "cross",
+  "arms": {
+   "N": {
+    "mark": "none"
+   },
+   "S": {
+    "mark": "none"
+   },
+   "E": {
+    "mark": "none",
+    "zebra": true
+   },
+   "W": {
+    "mark": "none"
+   }
+  },
+  "tram": null,
+  "vehicles": [
+   {
+    "label": "A",
+    "type": "me",
+    "from": "S",
+    "to": "E"
+   },
+   {
+    "label": "B",
+    "type": "ped",
+    "from": "E",
+    "to": "E"
+   }
+  ],
+  "order": [
+   "B",
+   "A"
+  ],
+  "explain": "Pedestrians on a zebra crossing always go first, also when you are turning."
+ },
+ {
+  "id": "p14",
+  "title": "Ambulance with blue lights and siren",
+  "kind": "cross",
+  "arms": {
+   "N": {
+    "mark": "none"
+   },
+   "E": {
+    "mark": "none"
+   },
+   "S": {
+    "mark": "none"
+   },
+   "W": {
+    "mark": "none"
+   }
+  },
+  "tram": null,
+  "vehicles": [
+   {
+    "label": "A",
+    "type": "me",
+    "from": "S",
+    "to": "N"
+   },
+   {
+    "label": "B",
+    "type": "police",
+    "from": "W",
+    "to": "E"
+   }
+  ],
+  "order": [
+   "B",
+   "A"
+  ],
+  "explain": "Priority vehicles using blue lights and a siren go first everywhere. Make room for them."
+ },
+ {
+  "id": "p15",
+  "title": "T-junction, no signs",
+  "kind": "tee",
+  "arms": {
+   "E": {
+    "mark": "none"
+   },
+   "S": {
+    "mark": "none"
+   },
+   "W": {
+    "mark": "none"
+   }
+  },
+  "tram": null,
+  "vehicles": [
+   {
+    "label": "A",
+    "type": "me",
+    "from": "W",
+    "to": "E"
+   },
+   {
+    "label": "B",
+    "type": "car",
+    "from": "S",
+    "to": "W"
+   }
+  ],
+  "order": [
+   "B",
+   "A"
+  ],
+  "explain": "A T-junction without signs is still an equal junction: B comes from your right and goes first."
+ },
+ {
+  "id": "p16",
+  "title": "Entering a roundabout",
+  "kind": "roundabout",
+  "arms": {
+   "N": {
+    "mark": "giveway"
+   },
+   "E": {
+    "mark": "giveway"
+   },
+   "S": {
+    "mark": "giveway"
+   },
+   "W": {
+    "mark": "giveway"
+   }
+  },
+  "tram": null,
+  "vehicles": [
+   {
+    "label": "A",
+    "type": "me",
+    "from": "S",
+    "to": "N"
+   },
+   {
+    "label": "B",
+    "type": "car",
+    "from": "W",
+    "to": "E",
+    "ring": true
+   }
+  ],
+  "order": [
+   "B",
+   "A"
+  ],
+  "explain": "Roundabouts normally have give-way signs and shark teeth: traffic already on the roundabout goes first."
+ }
+]

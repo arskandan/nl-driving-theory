@@ -1,0 +1,658 @@
+[
+ {
+  "id": "driver",
+  "title": "You, the driver",
+  "summary": "Fitness, alcohol, phones and the starter period.",
+  "sections": [
+   {
+    "h": "Driving well starts before you get in",
+    "text": "Half of safe driving is knowing the rules; the other half is the state you are in. Check yourself and the conditions before you leave.",
+    "points": [
+     "Tiredness, stress, strong emotions, illness and some medicines slow your reactions.",
+     "Check the weather (ice, fog, strong wind) and leave early in rush hour so you never have to hurry.",
+     "Medicines with a yellow/orange warning sticker can make you unfit to drive: read the leaflet."
+    ]
+   },
+   {
+    "h": "How you process traffic",
+    "text": "Experienced drivers run the same loop again and again: observe, predict, decide, act.",
+    "points": [
+     "Observe: who and what is around you, including far ahead and at the sides.",
+     "Predict: what will others do? What do the rules say?",
+     "Decide and act: brake, steer or accelerate in good time, smoothly."
+    ]
+   },
+   {
+    "h": "Alcohol and drugs",
+    "text": "Alcohol slows reactions, narrows your field of view (tunnel vision) and makes you overconfident.",
+    "points": [
+     "Experienced drivers: maximum 0.5 ‰ in the blood (220 µg/l in exhaled breath).",
+     "Starting drivers: maximum 0.2 ‰ (88 µg/l) - in practice that means no alcohol at all.",
+     "You are a starting driver for 5 years after your first licence (7 years if your first licence was obtained at 16).",
+     "Driving under the influence of drugs is also forbidden; combining drugs and alcohol is extra dangerous.",
+     "Every standard glass contains about the same amount of alcohol (beer, wine or spirits). Only time removes it."
+    ]
+   },
+   {
+    "h": "Phone and distraction",
+    "text": "While you are driving you may not hold a phone or any other mobile electronic device (tablet, music player, navigation). This applies to all drivers, cyclists included.",
+    "points": [
+     "Hands-free calling and a device in a phone holder are allowed; you may also hold the phone once you are fully stationary. It still distracts you, so set navigation before you drive off.",
+     "Starting drivers get a registration (penalty point) for serious offences; a second one in the starter period is reported to the CBR, which can impose measures."
+    ]
+   }
+  ],
+  "signs": []
+ },
+ {
+  "id": "terms",
+  "title": "Road users & key terms",
+  "summary": "Who counts as a driver, and what is 'the road'?",
+  "sections": [
+   {
+    "h": "The road",
+    "text": "In the rules, 'the road' is everything public between the buildings: carriageway, cycle paths, verges, pavements and footpaths.",
+    "points": [
+     "Carriageway (rijbaan): the part for vehicles.",
+     "A lane (rijstrook) is a part of the carriageway, often marked with lines."
+    ]
+   },
+   {
+    "h": "Pedestrians and drivers",
+    "text": "Every road user is either a pedestrian or a driver. This matters, because priority rules at junctions only apply between drivers.",
+    "points": [
+     "Pedestrians: people on foot, also when pushing a bicycle or moped. A wheelchair user on the pavement or a zebra crossing also follows the pedestrian rules.",
+     "People on roller skates or ice skates follow the rules for pedestrians.Drivers: everyone else, including cyclists, horse riders and people leading cattle or horses."
+    ]
+   },
+   {
+    "h": "Vehicle types you must know",
+    "text": "The exam often asks which rules apply to which vehicle.",
+    "points": [
+     "Motor vehicle: any motorised vehicle except mopeds, motor-assisted bicycles and invalid carriages. Vehicles on rails (trams, trains) are not motor vehicles.",
+     "Light moped (snorfiets, blue plate): max 25 km/h, usually uses the cycle path.",
+     "Moped (bromfiets, yellow plate): faster moped with its own rules.",
+     "Microcar (brommobiel): max 45 km/h, needs an AM licence.",
+     "Goods vehicle (lorry): a motor vehicle for goods with a maximum permitted mass over 3,500 kg.",
+     "Priority vehicle: police, fire brigade, ambulance (and some others) using blue flashing lights AND a siren."
+    ]
+   },
+   {
+    "h": "What your B licence covers",
+    "text": "With category B you may drive a car up to 3,500 kg maximum mass with at most 8 passengers.",
+    "points": [
+     "You may tow a light trailer (max 750 kg), or a heavier trailer as long as car + trailer stay within 3,500 kg.",
+     "For heavier combinations you need an extra licence (B+ code 96 or BE)."
+    ]
+   }
+  ],
+  "signs": [
+   "builtup",
+   "endbuiltup"
+  ]
+ },
+ {
+  "id": "hierarchy",
+  "title": "Who to obey & where to drive",
+  "summary": "Order of importance and keeping right.",
+  "sections": [
+   {
+    "h": "Order of importance",
+    "text": "When instructions disagree, follow the highest one in this list.",
+    "points": [
+     "1. Instructions from authorised people (police, traffic controllers). Follow them even if a light is red.",
+     "2. Traffic lights.",
+     "3. Traffic signs and road markings.",
+     "4. Traffic rules (such as 'traffic from the right goes first')."
+    ]
+   },
+   {
+    "h": "Keep right",
+    "text": "All drivers keep as far to the right as is reasonably possible.",
+    "points": [
+     "Cyclists may ride two abreast (not riders of motor-assisted bicycles).",
+     "You may use a lane further left to overtake, or to get in lane to turn left.",
+     "On a road with several lanes, go back to the right lane after overtaking."
+    ]
+   },
+   {
+    "h": "Article 5: the basic duty",
+    "text": "Everyone must avoid causing danger or hindrance on the road. This applies even when no specific rule covers the situation.",
+    "points": [
+     "Don't drive with dirty windows or broken mirrors.",
+     "Adapt your speed: not too fast near playing children, not dangerously slow on a fast road.",
+     "No unnecessary noise (loud exhaust, revving)."
+    ]
+   }
+  ],
+  "signs": [
+   "keepright"
+  ]
+ },
+ {
+  "id": "speed",
+  "title": "Speed & distance",
+  "summary": "Speed limits and stopping distance.",
+  "sections": [
+   {
+    "h": "Default speed limits for cars",
+    "text": "If no sign says otherwise, these limits apply.",
+    "points": [
+     "Residential zone (woonerf): maximum 15 km/h.",
+     "Built-up area: 50 km/h (many streets are 30 km/h zones, shown by signs).",
+     "Outside built-up area: 80 km/h (many rural roads are signed 60 km/h).",
+     "Expressway (autoweg, 'main road'): 100 km/h.",
+     "Motorway (autosnelweg): 130 km/h by law, but almost all motorways have 100 km/h from 06:00 to 19:00; at night the signs show 100, 120 or 130.",
+     "Car with a trailer: never faster than 90 km/h; on 80 km/h roads the lower limit applies."
+    ]
+   },
+   {
+    "h": "Always be able to stop",
+    "text": "You must always be able to stop within the distance you can see to be clear. A speed limit is a maximum, not a target.",
+    "points": [
+     "Stopping distance = reaction distance + braking distance.",
+     "Reaction distance grows with speed and with your reaction time (tiredness, alcohol, phone).",
+     "Braking distance roughly quadruples when your speed doubles.",
+     "Wet, icy or gravel surfaces, worn tyres and bad brakes make braking distance longer."
+    ]
+   },
+   {
+    "h": "Following distance",
+    "text": "Keep enough distance to stop safely. A common guideline is at least 2 seconds behind the vehicle in front; more in rain, fog or darkness.",
+    "points": [
+     "Pick a fixed point; when the car ahead passes it, count 'twenty-one, twenty-two'. You should not reach the point before you finish.",
+     "Tailgating (bumperkleven) is a serious offence and a common cause of crashes."
+    ]
+   }
+  ],
+  "signs": [
+   "max50",
+   "endmax",
+   "advisory70",
+   "zone30",
+   "max100day"
+  ]
+ },
+ {
+  "id": "priority",
+  "title": "Priority at junctions",
+  "summary": "Right goes first - and the exceptions.",
+  "sections": [
+   {
+    "h": "First ask: where does the other come from?",
+    "text": "At a junction there are two kinds of rules. Which one applies depends on where the other road user comes from, not where they are going.",
+    "points": [
+     "From another road (left or right)? Use the priority rules.",
+     "On the same road as you (in front or behind, same or opposite direction)? Use the turning rules (next lesson)."
+    ]
+   },
+   {
+    "h": "The basic rule",
+    "text": "At a junction without signs or markings, drivers coming from the right go first.",
+    "points": [
+     "This only applies between drivers: pedestrians on a side road do not get priority from the right.",
+     "Cyclists coming from the right DO count - they are drivers.",
+     "Don't enter a junction if you would have to stop on it (don't block the junction)."
+    ]
+   },
+   {
+    "h": "Exceptions (in this order)",
+    "text": "Several situations override 'right goes first'.",
+    "points": [
+     "Signs and markings: on a priority road, or with give-way signs/shark teeth, the signs decide.",
+     "Paved roads go before unpaved roads.",
+     "At a junction of equal roads, trams go first over all other drivers.",
+     "Coming out of an exit (driveway, car park, petrol station) is a special manoeuvre: you give way to all other traffic, pedestrians included.",
+     "Priority vehicles (police, fire brigade, ambulance) using blue lights and a siren: everyone must give them priority, at all times."
+    ]
+   },
+   {
+    "h": "Signs that tell you who goes first",
+    "text": "Learn these by shape.",
+    "points": [
+     "Yellow diamond: you are on a priority road until the 'end' sign.",
+     "Inverted triangle and 'shark teeth' on the road: give way.",
+     "Octagonal STOP sign: stop completely at the line, then give way.",
+     "Triangle with thick and thin lines: you have priority at the next junction."
+    ]
+   }
+  ],
+  "signs": [
+   "priorityroad",
+   "endpriority",
+   "crossprio",
+   "sideleft",
+   "sideright",
+   "giveway",
+   "stop"
+  ]
+ },
+ {
+  "id": "turning",
+  "title": "Turning",
+  "summary": "Straight on goes first on the same road.",
+  "sections": [
+   {
+    "h": "The turning rule (art. 18 RVV)",
+    "text": "When you turn, you give way to all oncoming drivers, and to drivers behind you on your left or right who are going in the same direction.",
+    "points": [
+     "This includes cyclists and moped riders on a cycle lane or cycle path beside you - check your mirror and blind spot before turning right.",
+     "Pedestrians crossing at a zebra crossing always go first (art. 49)."
+    ]
+   },
+   {
+    "h": "Turning left vs. oncoming right turn",
+    "text": "If you turn left and an oncoming driver turns right at the same junction, the right-turner goes first.",
+    "points": []
+   },
+   {
+    "h": "Trams",
+    "text": "Tram drivers are exempt from these turning rules: a turning tram goes first.",
+    "points": []
+   },
+   {
+    "h": "How to turn",
+    "text": "Signal in good time, get in lane, slow down, look, turn.",
+    "points": [
+     "Turning right: keep close to the right edge so no cyclist can squeeze between you and the kerb.",
+     "Turning left: get in lane near the middle of the road, let oncoming traffic going straight or right pass, then turn in a smooth curve.",
+     "Turn off your indicator after the turn."
+    ]
+   }
+  ],
+  "signs": []
+ },
+ {
+  "id": "roundabouts",
+  "title": "Roundabouts",
+  "summary": "A roundabout is a junction.",
+  "sections": [
+   {
+    "h": "Rules",
+    "text": "A roundabout is just a junction, so normal priority rules apply. Traffic goes round anticlockwise.",
+    "points": [
+     "Most roundabouts have give-way signs and shark teeth: traffic already on the roundabout goes first.",
+     "Without those signs, traffic from the right (the entering traffic) would have priority - this is rare.",
+     "When leaving, traffic continuing on the roundabout goes first, and cyclists on a cycle path around it often do too: check the signs."
+    ]
+   },
+   {
+    "h": "Indicating",
+    "text": "Indicate so others know what you will do.",
+    "points": [
+     "Going right (first exit): indicate right before entering.",
+     "Going left: indicate left before entering, then right just before your exit.",
+     "Going straight on: no indicator on entering; indicate right before your exit."
+    ]
+   },
+   {
+    "h": "Lanes",
+    "text": "On larger roundabouts, arrows on the road or overhead signs show which lane to choose. Choose your lane early and stay in it.",
+    "points": []
+   }
+  ],
+  "signs": [
+   "roundabout"
+  ]
+ },
+ {
+  "id": "manoeuvres",
+  "title": "Special manoeuvres & overtaking",
+  "summary": "You give way during every special manoeuvre.",
+  "sections": [
+   {
+    "h": "What is a special manoeuvre?",
+    "text": "During a special manoeuvre you must let all other traffic go first.",
+    "points": [
+     "Driving off from the kerb or a parking place, and stopping at the side.",
+     "Reversing and turning around (U-turn).",
+     "Entering or leaving an exit (driveway, car park).",
+     "Joining from an acceleration lane, and changing lanes."
+    ]
+   },
+   {
+    "h": "How to do it",
+    "text": "Mirrors, blind spot, indicate briefly, then go only when it is clear.",
+    "points": [
+     "Mirrors don't show everything: always check the blind spot over your shoulder.",
+     "Switch the indicator off when the manoeuvre is finished."
+    ]
+   },
+   {
+    "h": "Overtaking",
+    "text": "Overtake on the left and leave enough space (at least 1.5 m from cyclists is a good habit).",
+    "points": [
+     "A driver who has moved left and signals to turn left is overtaken on the right.",
+     "Trams may be overtaken on the right.",
+     "Never overtake directly before or on a pedestrian crossing.",
+     "Don't overtake where a 'no overtaking' sign or a solid line forbids it, or when you can't see far enough ahead.",
+     "Being overtaken? Keep right and don't speed up."
+    ]
+   }
+  ],
+  "signs": [
+   "noovertake",
+   "endnoovertake",
+   "noovertaketrucks",
+   "nouturn"
+  ]
+ },
+ {
+  "id": "parking",
+  "title": "Stopping & parking",
+  "summary": "Where you may not stand still.",
+  "sections": [
+   {
+    "h": "Stopping vs parking",
+    "text": "Stopping means standing still for a moment. Parking means standing still for longer than needed to let people in or out or to load/unload directly.",
+    "points": []
+   },
+   {
+    "h": "No stopping",
+    "text": "You may not stop at all (except in traffic):",
+    "points": [
+     "On a junction or level crossing, in a tunnel.",
+     "On a cycle path or in a cycle lane, and in a bus lane.",
+     "On a pedestrian crossing or within 5 m of one.",
+     "At a bus stop: within the markings, or without markings within 12 m of the bus stop sign (except to let passengers in or out).",
+     "Along a continuous yellow line, and where the 'no stopping' sign applies.",
+     "On the carriageway of motorways and expressways."
+    ]
+   },
+   {
+    "h": "No parking",
+    "text": "Parking is also forbidden:",
+    "points": [
+     "On or within 5 m of a junction.",
+     "In front of entrances and exits.",
+     "On the carriageway of a priority road outside built-up areas.",
+     "On a pavement, footpath or cycle path.",
+     "In a loading/unloading area, in permit-holder bays without a permit, and where the 'no parking' sign applies.",
+     "Double parking is never allowed.",
+     "In a woonerf: only in the marked parking places."
+    ]
+   },
+   {
+    "h": "Paid parking and blue zones",
+    "text": "In a blue zone you may park for a limited time with your parking disc set to your arrival time.",
+    "points": [
+     "Disabled parking places may only be used with a valid disabled parking card."
+    ]
+   }
+  ],
+  "signs": [
+   "nostopping",
+   "noparking",
+   "parking",
+   "bluezone",
+   "disabledparking"
+  ]
+ },
+ {
+  "id": "motorways",
+  "title": "Motorways & expressways",
+  "summary": "Joining, exiting and overhead signs.",
+  "sections": [
+   {
+    "h": "Who may use them",
+    "text": "Motorways may only be used by vehicles that can go faster than 60 km/h. Pedestrians, cyclists and mopeds are not allowed on motorways and expressways.",
+    "points": [
+     "No U-turns, no reversing and no stopping on the carriageway.",
+     "The hard shoulder (vluchtstrook) is only for emergencies.",
+     "On motorways with 3 or more lanes, goods vehicles and combinations longer than 7 m must keep to the two right-hand lanes (except when changing lanes)."
+    ]
+   },
+   {
+    "h": "Joining",
+    "text": "Use the acceleration lane to reach the speed of the traffic, then merge into a gap. Traffic on the motorway has priority.",
+    "points": [
+     "Look far ahead early, use your mirrors and check your blind spot.",
+     "Don't stop at the end of the acceleration lane unless there is really no gap."
+    ]
+   },
+   {
+    "h": "Exiting",
+    "text": "Indicate about 300 m before the exit, move onto the deceleration lane at the same speed, and only then slow down.",
+    "points": [
+     "Missed your exit? Drive on to the next one. Never reverse or turn."
+    ]
+   },
+   {
+    "h": "Overhead signs (matrix)",
+    "text": "Signs above the lanes are binding.",
+    "points": [
+     "Red cross: you may not use this lane - leave it in good time.",
+     "White arrow: early warning that a red cross follows; move over.",
+     "Green arrow or a speed limit: the lane may be used, and the speed shown is the maximum.",
+     "A rush-hour lane (spitsstrook) may only be used when it is shown as open."
+    ]
+   },
+   {
+    "h": "Queues and lane merging",
+    "text": "When two lanes become one, the recommended way is to zip merge (ritsen): drive on in your lane to where the lanes join, then take turns one by one.",
+    "points": [
+     "Watch for sudden queues: slow down early and keep distance."
+    ]
+   },
+   {
+    "h": "Breakdown",
+    "text": "Advice from road authorities: move onto the hard shoulder if you can, put on hazard lights, get out on the side away from traffic and wait behind the crash barrier. Call for help.",
+    "points": []
+   }
+  ],
+  "signs": [
+   "motorway",
+   "endmotorway",
+   "expressway",
+   "queues"
+  ]
+ },
+ {
+  "id": "lights",
+  "title": "Lights & visibility",
+  "summary": "To see and to be seen.",
+  "sections": [
+   {
+    "h": "Front",
+    "text": "Dipped beam is required at night, and during the day when visibility is seriously restricted.",
+    "points": [
+     "Main beam: allowed at night instead of dipped beam, but not when there is oncoming traffic or you are driving closely behind someone.",
+     "Front fog lights: only when fog, snowfall or rain seriously restricts visibility (guideline: under 200 m). Then dipped beam is not required.",
+     "Use dipped beam in tunnels too, so you see and are seen."
+    ]
+   },
+   {
+    "h": "Rear",
+    "text": "Rear fog light: only when fog or snowfall limits visibility to less than 50 m. Not in heavy rain - it dazzles drivers behind you.",
+    "points": [
+     "Brake lights, tail lights and number-plate light must work.",
+     "Tip: motorway marker posts (hectometer posts) are 100 m apart - use them to judge visibility."
+    ]
+   },
+   {
+    "h": "Horn and headlight flash",
+    "text": "You may only use the horn or flash your headlights to warn of danger - not to greet or hurry someone.",
+    "points": []
+   }
+  ],
+  "signs": []
+ },
+ {
+  "id": "special",
+  "title": "Crossings, buses, weather",
+  "summary": "Zebra crossings, level crossings and slippery roads.",
+  "sections": [
+   {
+    "h": "Zebra crossings",
+    "text": "Give way to pedestrians and wheelchair users who are crossing, or are waiting to cross.",
+    "points": [
+     "Approach slowly when people are near the crossing.",
+     "No overtaking directly before or on the crossing; no stopping on it or within 5 m of it."
+    ]
+   },
+   {
+    "h": "Traffic lights",
+    "text": "Red: stop. Amber: stop if you can do so safely. Green: go if the way is clear.",
+    "points": [
+     "A green arrow means no conflicting traffic has green in your direction.",
+     "A flashing amber light means: take care, the normal priority rules and signs apply."
+    ]
+   },
+   {
+    "h": "Buses and trams",
+    "text": "Inside built-up areas, give a bus the chance to pull away from a stop when its driver signals.",
+    "points": [
+     "Be careful around trams: they need a long distance to stop."
+    ]
+   },
+   {
+    "h": "Level crossings",
+    "text": "When the lights flash red or the bells ring, you must stop - even if the barriers aren't down yet.",
+    "points": [
+     "Rail vehicles always go first.",
+     "Only drive onto the crossing when the road beyond is clear and you can cross it completely. Never stop on it."
+    ]
+   },
+   {
+    "h": "Tunnels",
+    "text": "Switch on dipped headlights before you enter. You may not stop in a tunnel.",
+    "points": []
+   },
+   {
+    "h": "Slippery roads",
+    "text": "Ice can form when the temperature is near or below 0 °C, especially on bridges. After a long dry period, the first rain also makes roads slippery.",
+    "points": [
+     "Brake, steer and accelerate gently; keep more distance.",
+     "Aquaplaning: water lifts the tyres off the road. Take your foot off the accelerator, hold the steering wheel straight and don't brake hard.",
+     "Skidding: look and steer where you want to go; brake again only when you have control. ABS lets you steer while braking hard."
+    ]
+   },
+   {
+    "h": "Dike roads and wind",
+    "text": "Dike roads are often narrow with steep sides and hidden side roads; drive calmly. Expect gusts of crosswind on bridges and open stretches.",
+    "points": []
+   }
+  ],
+  "signs": [
+   "zebrasign",
+   "gates",
+   "nogates",
+   "slippery",
+   "crosswind",
+   "lights"
+  ]
+ },
+ {
+  "id": "vehicle",
+  "title": "Your car, passengers & load",
+  "summary": "Seat belts, children, tyres and load.",
+  "sections": [
+   {
+    "h": "Seat belts and children",
+    "text": "Drivers and passengers must use the seat belts available to them, in the front and in the back.",
+    "points": [
+     "Passengers under 18 who are shorter than 1.35 m must use a suitable child restraint (baby seat, child seat or booster) that meets European standards.",
+     "A rear-facing child seat in the front: the passenger airbag must be switched off (follow the car manual)."
+    ]
+   },
+   {
+    "h": "Tyres and checks",
+    "text": "Tyre tread must be at least 1.6 mm deep. Check tyre pressure regularly: low pressure means worse grip and more fuel.",
+    "points": [
+     "Lights, brakes, mirrors and windows must be in good order.",
+     "Animals must be transported so they can't disturb the driver."
+    ]
+   },
+   {
+    "h": "Load",
+    "text": "Load must be secured so it cannot move or fall off. Loose objects become dangerous projectiles in a crash.",
+    "points": [
+     "A load sticking out behind the car must be clearly marked.",
+     "Check the maximum load and towing weight in your car's documents."
+    ]
+   }
+  ],
+  "signs": []
+ },
+ {
+  "id": "adas",
+  "title": "Driver-assistance systems",
+  "summary": "Helpful, but you stay responsible.",
+  "sections": [
+   {
+    "h": "Common systems",
+    "text": "Modern cars have many assistance systems. The exam asks what they do and, above all, when they don't work.",
+    "points": [
+     "ABS: stops wheels locking so you can steer while braking hard.",
+     "ESC/ESP: brakes individual wheels to prevent skidding.",
+     "Adaptive cruise control (ACC): keeps a set speed and distance to the car ahead.",
+     "Lane keeping assist: warns or steers when you drift out of your lane.",
+     "Emergency braking (AEB): brakes automatically if a collision is near.",
+     "Intelligent speed assistance (ISA): warns when you exceed the limit; required on new cars in the EU since July 2024.",
+     "Blind-spot warning, parking sensors and cameras."
+    ]
+   },
+   {
+    "h": "Limits",
+    "text": "Systems can fail or switch off without much warning.",
+    "points": [
+     "Dirt, snow, rain, fog and low sun can blind cameras and sensors.",
+     "Lane keeping needs clear lines; at road works lines can confuse it.",
+     "Adaptive cruise may react late to stationary vehicles or cars cutting in.",
+     "Speed assistance can read the wrong limit; the signs on the road are what count.",
+     "You remain the driver: keep your hands on the wheel and your eyes on the road."
+    ]
+   }
+  ],
+  "signs": []
+ },
+ {
+  "id": "environment",
+  "title": "Environment & accidents",
+  "summary": "Driving economically, and what to do after a crash.",
+  "sections": [
+   {
+    "h": "Economical driving",
+    "text": "Driving smoothly is safer and cheaper.",
+    "points": [
+     "Shift up early and drive at low revs; anticipate so you brake less.",
+     "Correct tyre pressure, no unused roof rack, and less air-conditioning save fuel.",
+     "Switch off the engine when you wait longer than about a minute.",
+     "Some cities have environmental zones that older (diesel) vehicles may not enter."
+    ]
+   },
+   {
+    "h": "After an accident",
+    "text": "If you are involved in an accident, you may not drive away.",
+    "points": [
+     "Stop, make the scene safe (hazard lights, warning triangle where it is safe to place one).",
+     "Help the injured and call 112 if needed.",
+     "Give your name, address and number plate to those involved; leaving the scene is a crime.",
+     "Leaving someone behind helpless is also a crime.",
+     "Fill in a European accident report form together if possible."
+    ]
+   }
+  ],
+  "signs": []
+ },
+ {
+  "id": "signs",
+  "title": "Traffic signs",
+  "summary": "Shapes and colours tell you the type of sign.",
+  "sections": [
+   {
+    "h": "Read the shape first",
+    "text": "Even before you can read a sign, its shape and colour tell you what kind of message it is.",
+    "points": [
+     "Red triangle, point up: warning of danger ahead.",
+     "Red circle: prohibition or limit (no entry, max speed).",
+     "Blue circle: something you must do (mandatory).",
+     "Blue square or rectangle: information or a special road (motorway, zone).",
+     "Grey diagonal stripes: the end of an earlier sign.",
+     "Inverted triangle and STOP octagon: give way."
+    ]
+   }
+  ],
+  "signs": []
+ }
+]

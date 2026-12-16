@@ -1,0 +1,1299 @@
+[
+ {
+  "topic": "driver",
+  "type": "number",
+  "q": "You got your first driving licence 2 years ago. What is the maximum blood alcohol level you may drive with, in promille? (type e.g. 0.5)",
+  "answer": 0.2,
+  "unit": "‰",
+  "explain": "Starting drivers (first 5 years, or 7 if the first licence was obtained at 16) may have at most 0.2 ‰.",
+  "sign": null,
+  "id": "q1"
+ },
+ {
+  "topic": "driver",
+  "type": "number",
+  "q": "You have had your licence for 10 years. What is the maximum blood alcohol level, in promille?",
+  "answer": 0.5,
+  "unit": "‰",
+  "explain": "Experienced drivers may have at most 0.5 ‰ in the blood (220 µg/l in exhaled breath).",
+  "sign": null,
+  "id": "q2"
+ },
+ {
+  "topic": "driver",
+  "type": "mc",
+  "q": "How long are you a 'starting driver' if you get your car licence at 18 as your first licence?",
+  "options": [
+   "3 years",
+   "5 years",
+   "7 years"
+  ],
+  "answer": 1,
+  "explain": "A first licence obtained at 17 or older gives a 5-year starter period; at 16 it is 7 years.",
+  "sign": null,
+  "id": "q3"
+ },
+ {
+  "topic": "driver",
+  "type": "yesno",
+  "q": "You are waiting at a red light with the car completely stationary. May you hold your phone?",
+  "answer": 1,
+  "explain": "The ban is on holding a mobile device while driving. When you are fully stationary you may hold it - but stay alert for the light changing.",
+  "sign": null,
+  "id": "q4"
+ },
+ {
+  "topic": "driver",
+  "type": "yesno",
+  "q": "May you hold your phone to make a call while driving slowly in a queue?",
+  "answer": 0,
+  "explain": "While driving you may not hold any mobile electronic device. Use hands-free or a phone holder.",
+  "sign": null,
+  "id": "q5"
+ },
+ {
+  "topic": "driver",
+  "type": "yesno",
+  "q": "Is a phone in a fixed phone holder allowed for navigation while driving?",
+  "answer": 1,
+  "explain": "A device in a holder may be used; you just may not hold it.",
+  "sign": null,
+  "id": "q6"
+ },
+ {
+  "topic": "driver",
+  "type": "mc",
+  "q": "Which of these does NOT reduce your fitness to drive?",
+  "options": [
+   "Tiredness",
+   "Some medicines",
+   "A full tank of fuel"
+  ],
+  "answer": 2,
+  "explain": "Tiredness, stress, emotions, alcohol, drugs and some medicines all reduce your fitness to drive.",
+  "sign": null,
+  "id": "q7"
+ },
+ {
+  "topic": "driver",
+  "type": "mc",
+  "q": "What removes alcohol from your body?",
+  "options": [
+   "Coffee",
+   "Time",
+   "A cold shower"
+  ],
+  "answer": 1,
+  "explain": "Only time lets your body break down alcohol.",
+  "sign": null,
+  "id": "q8"
+ },
+ {
+  "topic": "driver",
+  "type": "yesno",
+  "q": "Does a glass of beer contain about the same amount of alcohol as a standard glass of wine?",
+  "answer": 1,
+  "explain": "Standard glasses of beer, wine and spirits contain roughly the same amount of alcohol.",
+  "sign": null,
+  "id": "q9"
+ },
+ {
+  "topic": "terms",
+  "type": "mc",
+  "q": "Which road user counts as a pedestrian?",
+  "options": [
+   "A cyclist",
+   "Someone pushing a bicycle",
+   "A horse rider"
+  ],
+  "answer": 1,
+  "explain": "People pushing a bicycle or moped follow the rules for pedestrians. Cyclists and horse riders are drivers.",
+  "sign": null,
+  "id": "q10"
+ },
+ {
+  "topic": "terms",
+  "type": "mc",
+  "q": "Which of these is a driver?",
+  "options": [
+   "Someone on roller skates",
+   "Someone leading cattle",
+   "Someone walking a dog"
+  ],
+  "answer": 1,
+  "explain": "Everyone who is not a pedestrian is a driver, including people leading animals. Skaters follow pedestrian rules.",
+  "sign": null,
+  "id": "q11"
+ },
+ {
+  "topic": "terms",
+  "type": "yesno",
+  "q": "Is a tram a motor vehicle?",
+  "answer": 0,
+  "explain": "Vehicles that run on rails are not motor vehicles.",
+  "sign": null,
+  "id": "q12"
+ },
+ {
+  "topic": "terms",
+  "type": "yesno",
+  "q": "Is a moped a motor vehicle according to the traffic rules?",
+  "answer": 0,
+  "explain": "Mopeds, motor-assisted bicycles and invalid carriages are excluded from the definition of motor vehicle.",
+  "sign": null,
+  "id": "q13"
+ },
+ {
+  "topic": "terms",
+  "type": "number",
+  "q": "With a B licence, what is the maximum permitted mass (in kg) of a trailer you may always tow, whatever the combination weight?",
+  "answer": 750,
+  "unit": "kg",
+  "explain": "A trailer up to 750 kg is always allowed with B. A heavier trailer is allowed only if car + trailer together stay within 3,500 kg.",
+  "sign": null,
+  "id": "q14"
+ },
+ {
+  "topic": "terms",
+  "type": "number",
+  "q": "Up to what total mass (kg) may a car + heavy trailer weigh with an ordinary B licence?",
+  "answer": 3500,
+  "unit": "kg",
+  "explain": "With B you may tow a trailer over 750 kg if the combined maximum mass stays within 3,500 kg. Up to 4,250 kg needs B+ (code 96).",
+  "sign": null,
+  "id": "q15"
+ },
+ {
+  "topic": "terms",
+  "type": "mc",
+  "q": "Which vehicle is a priority vehicle?",
+  "options": [
+   "A taxi with hazard lights on",
+   "An ambulance using blue lights and siren",
+   "A bus pulling away"
+  ],
+  "answer": 1,
+  "explain": "Priority vehicles use blue flashing lights and a two-tone horn (siren) during urgent duties.",
+  "sign": null,
+  "id": "q16"
+ },
+ {
+  "topic": "terms",
+  "type": "mc",
+  "q": "A goods vehicle (lorry) is a motor vehicle for goods with a maximum permitted mass of more than...",
+  "options": [
+   "2,500 kg",
+   "3,500 kg",
+   "7,500 kg"
+  ],
+  "answer": 1,
+  "explain": "The RVV defines a goods vehicle as having a maximum permitted mass over 3,500 kg.",
+  "sign": null,
+  "id": "q17"
+ },
+ {
+  "topic": "hierarchy",
+  "type": "mc",
+  "q": "A police officer signals you to drive on, but your traffic light is red. What do you do?",
+  "options": [
+   "Wait for green",
+   "Follow the officer's signal",
+   "Sound your horn and wait"
+  ],
+  "answer": 1,
+  "explain": "Instructions from authorised persons come first, above traffic lights, signs and rules.",
+  "sign": null,
+  "id": "q18"
+ },
+ {
+  "topic": "hierarchy",
+  "type": "mc",
+  "q": "What comes first: a traffic light or a traffic sign?",
+  "options": [
+   "The traffic light",
+   "The traffic sign",
+   "Whichever you see first"
+  ],
+  "answer": 0,
+  "explain": "Order: instructions from authorised persons, traffic lights, traffic signs (and markings), traffic rules.",
+  "sign": null,
+  "id": "q19"
+ },
+ {
+  "topic": "hierarchy",
+  "type": "yesno",
+  "q": "May two cyclists ride side by side?",
+  "answer": 1,
+  "explain": "Cyclists may ride two abreast. This does not apply to riders of motor-assisted bicycles.",
+  "sign": null,
+  "id": "q20"
+ },
+ {
+  "topic": "hierarchy",
+  "type": "yesno",
+  "q": "After overtaking on a two-lane road, should you return to the right-hand lane?",
+  "answer": 1,
+  "explain": "All drivers keep as far right as reasonably possible.",
+  "sign": null,
+  "id": "q21"
+ },
+ {
+  "topic": "hierarchy",
+  "type": "yesno",
+  "q": "Is driving with a loud, modified exhaust allowed if no specific sign forbids it?",
+  "answer": 0,
+  "explain": "Article 5 of the Road Traffic Act forbids behaviour that causes danger or hindrance, including unnecessary noise.",
+  "sign": null,
+  "id": "q22"
+ },
+ {
+  "topic": "speed",
+  "type": "number",
+  "q": "Default speed limit inside a built-up area (km/h)?",
+  "answer": 50,
+  "unit": "km/h",
+  "explain": "Inside built-up areas the default limit is 50 km/h.",
+  "sign": "builtup",
+  "id": "q23"
+ },
+ {
+  "topic": "speed",
+  "type": "number",
+  "q": "Default speed limit outside built-up areas, on an ordinary road (km/h)?",
+  "answer": 80,
+  "unit": "km/h",
+  "explain": "Outside built-up areas the default is 80 km/h.",
+  "sign": "endbuiltup",
+  "id": "q24"
+ },
+ {
+  "topic": "speed",
+  "type": "number",
+  "q": "Default speed limit on an expressway (autoweg) (km/h)?",
+  "answer": 100,
+  "unit": "km/h",
+  "explain": "Expressways ('main roads') have a 100 km/h default limit.",
+  "sign": "expressway",
+  "id": "q25"
+ },
+ {
+  "topic": "speed",
+  "type": "number",
+  "q": "It is 14:00 on a typical Dutch motorway. What is the maximum speed (km/h)?",
+  "answer": 100,
+  "unit": "km/h",
+  "explain": "Since March 2020, almost all motorways have 100 km/h between 06:00 and 19:00.",
+  "sign": "max100day",
+  "id": "q26"
+ },
+ {
+  "topic": "speed",
+  "type": "number",
+  "q": "Legal default maximum on motorways when no lower limit is signed (km/h)?",
+  "answer": 130,
+  "unit": "km/h",
+  "explain": "The law says 130 km/h, but signs (like 100 km/h during the day) often set a lower limit.",
+  "sign": "motorway",
+  "id": "q27"
+ },
+ {
+  "topic": "speed",
+  "type": "number",
+  "q": "Maximum speed in a woonerf (residential zone) (km/h)?",
+  "answer": 15,
+  "unit": "km/h",
+  "explain": "Drivers may not go faster than 15 km/h in a woonerf.",
+  "sign": "woonerf",
+  "id": "q28"
+ },
+ {
+  "topic": "speed",
+  "type": "number",
+  "q": "Maximum speed for a car towing a light trailer, on a motorway (km/h)?",
+  "answer": 90,
+  "unit": "km/h",
+  "explain": "Cars towing a trailer (up to 3,500 kg) may not go faster than 90 km/h.",
+  "sign": null,
+  "id": "q29"
+ },
+ {
+  "topic": "speed",
+  "type": "mc",
+  "q": "Stopping distance is...",
+  "options": [
+   "reaction distance + braking distance",
+   "braking distance only",
+   "reaction distance x 2"
+  ],
+  "answer": 0,
+  "explain": "Stopping distance = the distance covered while reacting + the distance needed to brake to a stop.",
+  "sign": null,
+  "id": "q30"
+ },
+ {
+  "topic": "speed",
+  "type": "mc",
+  "q": "You double your speed. What happens to the braking distance (roughly)?",
+  "options": [
+   "It doubles",
+   "It quadruples",
+   "It stays the same"
+  ],
+  "answer": 1,
+  "explain": "Braking distance grows with the square of the speed: twice as fast means about four times as far.",
+  "sign": null,
+  "id": "q31"
+ },
+ {
+  "topic": "speed",
+  "type": "yesno",
+  "q": "You may always drive at the posted speed limit, regardless of weather or visibility.",
+  "answer": 0,
+  "explain": "You must always be able to stop within the distance you can see to be clear (Art. 19). Adapt your speed.",
+  "sign": null,
+  "id": "q32"
+ },
+ {
+  "topic": "speed",
+  "type": "mc",
+  "q": "Which factor makes the REACTION distance longer?",
+  "options": [
+   "Wet road surface",
+   "Being tired",
+   "Worn tyres"
+  ],
+  "answer": 1,
+  "explain": "Reaction distance depends on your reaction time and speed. Road and tyres affect the braking distance.",
+  "sign": null,
+  "id": "q33"
+ },
+ {
+  "topic": "speed",
+  "type": "mc",
+  "q": "What does a blue square sign with '70' mean?",
+  "options": [
+   "Minimum speed 70",
+   "Recommended speed 70",
+   "Maximum speed 70"
+  ],
+  "answer": 1,
+  "explain": "Blue square = recommended speed: advice, not a legal limit.",
+  "sign": "advisory70",
+  "id": "q34"
+ },
+ {
+  "topic": "priority",
+  "type": "mc",
+  "q": "At an unmarked junction, who goes first?",
+  "options": [
+   "Traffic from the left",
+   "Traffic from the right",
+   "The fastest vehicle"
+  ],
+  "answer": 1,
+  "explain": "Art. 15: at junctions, drivers give priority to drivers approaching from the right.",
+  "sign": null,
+  "id": "q35"
+ },
+ {
+  "topic": "priority",
+  "type": "yesno",
+  "q": "At an unmarked junction, does a pedestrian crossing the side road on your right get priority from the right?",
+  "answer": 0,
+  "explain": "The priority rule applies between drivers. Pedestrians are not drivers.",
+  "sign": null,
+  "id": "q36"
+ },
+ {
+  "topic": "priority",
+  "type": "yesno",
+  "q": "At an unmarked junction, does a cyclist coming from your right go first?",
+  "answer": 1,
+  "explain": "A cyclist is a driver, so priority from the right applies.",
+  "sign": null,
+  "id": "q37"
+ },
+ {
+  "topic": "priority",
+  "type": "mc",
+  "q": "An unpaved road meets a paved road. Who goes first?",
+  "options": [
+   "Traffic from the right",
+   "Traffic on the paved road",
+   "Traffic on the unpaved road"
+  ],
+  "answer": 1,
+  "explain": "Drivers on unpaved roads give way to drivers on paved roads.",
+  "sign": null,
+  "id": "q38"
+ },
+ {
+  "topic": "priority",
+  "type": "yesno",
+  "q": "At a junction of equal roads, must you give way to a tram coming from your left?",
+  "answer": 1,
+  "explain": "All drivers must give priority to trams at junctions (unless signs say otherwise).",
+  "sign": null,
+  "id": "q39"
+ },
+ {
+  "topic": "priority",
+  "type": "mc",
+  "q": "You drive out of a driveway onto the road. Who must you let go first?",
+  "options": [
+   "Only cars from the right",
+   "All other traffic, pedestrians included",
+   "Nobody"
+  ],
+  "answer": 1,
+  "explain": "Coming out of an exit is a special manoeuvre (Art. 54): you let all other traffic go first.",
+  "sign": null,
+  "id": "q40"
+ },
+ {
+  "topic": "priority",
+  "type": "mc",
+  "q": "An ambulance approaches with blue lights and siren. What must you do?",
+  "options": [
+   "Keep your normal priority",
+   "Give it priority",
+   "Speed up to clear the road"
+  ],
+  "answer": 1,
+  "explain": "Road users must at all times give priority to emergency vehicles using blue lights and a siren.",
+  "sign": null,
+  "id": "q41"
+ },
+ {
+  "topic": "priority",
+  "type": "yesno",
+  "q": "May you enter a junction if you can see you will have to stop on it because of a queue?",
+  "answer": 0,
+  "explain": "Don't block a junction: only enter when you can drive across it.",
+  "sign": null,
+  "id": "q42"
+ },
+ {
+  "topic": "priority",
+  "type": "mc",
+  "q": "What does this sign mean?",
+  "options": [
+   "Give way",
+   "Priority road",
+   "End of priority road"
+  ],
+  "answer": 1,
+  "explain": "Yellow diamond: you are on a priority road.",
+  "sign": "priorityroad",
+  "id": "q43"
+ },
+ {
+  "topic": "priority",
+  "type": "mc",
+  "q": "What must you do at this sign?",
+  "options": [
+   "Slow down only",
+   "Stop completely and give way",
+   "Give way only to trams"
+  ],
+  "answer": 1,
+  "explain": "STOP: come to a complete stop at the line, then give way.",
+  "sign": "stop",
+  "id": "q44"
+ },
+ {
+  "topic": "priority",
+  "type": "mc",
+  "q": "What does this sign tell you about the next junction?",
+  "options": [
+   "You must give way",
+   "You have priority at the crossroads",
+   "Roundabout ahead"
+  ],
+  "answer": 1,
+  "explain": "The thick line is your road; traffic from the thin side roads must give way.",
+  "sign": "crossprio",
+  "id": "q45"
+ },
+ {
+  "topic": "priority",
+  "type": "yesno",
+  "q": "Do white triangles ('shark teeth') painted across your lane mean you must give way?",
+  "answer": 1,
+  "explain": "Shark teeth pointing at you mean: give way.",
+  "sign": null,
+  "id": "q46"
+ },
+ {
+  "topic": "turning",
+  "type": "mc",
+  "q": "You want to turn left. An oncoming car goes straight on. Who goes first?",
+  "options": [
+   "You",
+   "The oncoming car",
+   "Whoever is fastest"
+  ],
+  "answer": 1,
+  "explain": "Art. 18: turning drivers give way to all oncoming vehicles.",
+  "sign": null,
+  "id": "q47"
+ },
+ {
+  "topic": "turning",
+  "type": "mc",
+  "q": "You turn left; an oncoming driver turns right at the same junction. Who goes first?",
+  "options": [
+   "You",
+   "The right-turning driver",
+   "Traffic from the right"
+  ],
+  "answer": 1,
+  "explain": "Art. 18(2): left-turners yield to oncoming drivers turning right.",
+  "sign": null,
+  "id": "q48"
+ },
+ {
+  "topic": "turning",
+  "type": "mc",
+  "q": "You turn right. A cyclist beside you on the cycle lane goes straight on. Who goes first?",
+  "options": [
+   "You",
+   "The cyclist",
+   "Whoever arrives first"
+  ],
+  "answer": 1,
+  "explain": "Turning drivers give way to vehicles beside/behind them going the same direction. Check your blind spot.",
+  "sign": null,
+  "id": "q49"
+ },
+ {
+  "topic": "turning",
+  "type": "yesno",
+  "q": "Must a turning tram give way to cars going straight on along the same road?",
+  "answer": 0,
+  "explain": "Tram drivers are exempt from the turning rules.",
+  "sign": null,
+  "id": "q50"
+ },
+ {
+  "topic": "turning",
+  "type": "mc",
+  "q": "When turning right, where should you position your car?",
+  "options": [
+   "In the middle of the road",
+   "Close to the right edge",
+   "Wherever there is space"
+  ],
+  "answer": 1,
+  "explain": "Keep close to the right so no cyclist can squeeze in between you and the kerb.",
+  "sign": null,
+  "id": "q51"
+ },
+ {
+  "topic": "turning",
+  "type": "yesno",
+  "q": "Should you check your blind spot over your shoulder before turning right?",
+  "answer": 1,
+  "explain": "Mirrors don't show everything; cyclists are often in the blind spot.",
+  "sign": null,
+  "id": "q52"
+ },
+ {
+  "topic": "roundabouts",
+  "type": "mc",
+  "q": "You approach a roundabout with shark teeth and a give-way sign. Who goes first?",
+  "options": [
+   "You",
+   "Traffic already on the roundabout",
+   "Traffic from the right"
+  ],
+  "answer": 1,
+  "explain": "The signs and markings say: give way to traffic on the roundabout.",
+  "sign": "roundabout",
+  "id": "q53"
+ },
+ {
+  "topic": "roundabouts",
+  "type": "mc",
+  "q": "You go straight on at a roundabout. When do you indicate?",
+  "options": [
+   "Left before entering",
+   "Right just before your exit",
+   "Not at all"
+  ],
+  "answer": 1,
+  "explain": "No indicator on entering; indicate right before you leave.",
+  "sign": null,
+  "id": "q54"
+ },
+ {
+  "topic": "roundabouts",
+  "type": "mc",
+  "q": "You take the first exit (turning right). When do you indicate right?",
+  "options": [
+   "Before entering",
+   "Only after entering",
+   "Never"
+  ],
+  "answer": 0,
+  "explain": "Turning right: indicate right before you enter.",
+  "sign": null,
+  "id": "q55"
+ },
+ {
+  "topic": "roundabouts",
+  "type": "yesno",
+  "q": "Is a roundabout legally a junction?",
+  "answer": 1,
+  "explain": "A roundabout is a junction; the normal rules and its signs decide priority.",
+  "sign": null,
+  "id": "q56"
+ },
+ {
+  "topic": "roundabouts",
+  "type": "mc",
+  "q": "Which way does traffic go around a roundabout in the Netherlands?",
+  "options": [
+   "Clockwise",
+   "Anticlockwise",
+   "Either way"
+  ],
+  "answer": 1,
+  "explain": "Traffic keeps right, so it goes anticlockwise.",
+  "sign": null,
+  "id": "q57"
+ },
+ {
+  "topic": "manoeuvres",
+  "type": "mc",
+  "q": "On which side do you normally overtake?",
+  "options": [
+   "Left",
+   "Right",
+   "Either"
+  ],
+  "answer": 0,
+  "explain": "Art. 11: all overtaking is done on the left.",
+  "sign": null,
+  "id": "q58"
+ },
+ {
+  "topic": "manoeuvres",
+  "type": "yesno",
+  "q": "A car ahead has moved to the left and signals to turn left. May you pass it on the right?",
+  "answer": 1,
+  "explain": "Drivers who have moved left and signal a left turn are overtaken on the right.",
+  "sign": null,
+  "id": "q59"
+ },
+ {
+  "topic": "manoeuvres",
+  "type": "yesno",
+  "q": "May you overtake a tram on the right?",
+  "answer": 1,
+  "explain": "Trams may be overtaken on the right.",
+  "sign": null,
+  "id": "q60"
+ },
+ {
+  "topic": "manoeuvres",
+  "type": "yesno",
+  "q": "May you overtake directly before a pedestrian crossing?",
+  "answer": 0,
+  "explain": "Overtaking directly before or on a pedestrian crossing is not allowed.",
+  "sign": null,
+  "id": "q61"
+ },
+ {
+  "topic": "manoeuvres",
+  "type": "mc",
+  "q": "Which of these is a special manoeuvre?",
+  "options": [
+   "Driving straight on at a junction",
+   "Reversing",
+   "Stopping at a red light"
+  ],
+  "answer": 1,
+  "explain": "Special manoeuvres include driving off, reversing, turning around, entering/leaving exits, merging and changing lanes.",
+  "sign": null,
+  "id": "q62"
+ },
+ {
+  "topic": "manoeuvres",
+  "type": "mc",
+  "q": "During a special manoeuvre, who goes first?",
+  "options": [
+   "You",
+   "All other traffic",
+   "Only pedestrians"
+  ],
+  "answer": 1,
+  "explain": "Art. 54: drivers performing a special manoeuvre let all other traffic go first.",
+  "sign": null,
+  "id": "q63"
+ },
+ {
+  "topic": "manoeuvres",
+  "type": "yesno",
+  "q": "Changing lanes on a motorway: must you let traffic in the other lane go first?",
+  "answer": 1,
+  "explain": "Changing lanes is a special manoeuvre.",
+  "sign": null,
+  "id": "q64"
+ },
+ {
+  "topic": "manoeuvres",
+  "type": "mc",
+  "q": "What does this sign mean?",
+  "options": [
+   "No overtaking",
+   "Two-way traffic",
+   "Car park"
+  ],
+  "answer": 0,
+  "explain": "No overtaking of motor vehicles (other than two-wheelers).",
+  "sign": "noovertake",
+  "id": "q65"
+ },
+ {
+  "topic": "parking",
+  "type": "number",
+  "q": "Within how many metres of a pedestrian crossing may you not stop?",
+  "answer": 5,
+  "unit": "m",
+  "explain": "No stopping on a pedestrian crossing or within 5 m of it.",
+  "sign": "zebrasign",
+  "id": "q66"
+ },
+ {
+  "topic": "parking",
+  "type": "number",
+  "q": "No markings at a bus stop: within how many metres of the bus stop sign may you not stop?",
+  "answer": 12,
+  "unit": "m",
+  "explain": "Without markings, stopping is forbidden within 12 m of the bus stop sign (except to let passengers in or out).",
+  "sign": null,
+  "id": "q67"
+ },
+ {
+  "topic": "parking",
+  "type": "number",
+  "q": "Within how many metres of a junction may you not park?",
+  "answer": 5,
+  "unit": "m",
+  "explain": "Parking is forbidden on or within 5 m of a junction.",
+  "sign": null,
+  "id": "q68"
+ },
+ {
+  "topic": "parking",
+  "type": "yesno",
+  "q": "May you stop briefly on a cycle path to let a passenger out?",
+  "answer": 0,
+  "explain": "Stopping on a cycle path or in a cycle lane is forbidden.",
+  "sign": null,
+  "id": "q69"
+ },
+ {
+  "topic": "parking",
+  "type": "yesno",
+  "q": "May you stop in a tunnel to check your map?",
+  "answer": 0,
+  "explain": "Stopping in a tunnel is forbidden.",
+  "sign": null,
+  "id": "q70"
+ },
+ {
+  "topic": "parking",
+  "type": "yesno",
+  "q": "Is double parking allowed if you put your hazard lights on?",
+  "answer": 0,
+  "explain": "Double parking is never allowed.",
+  "sign": null,
+  "id": "q71"
+ },
+ {
+  "topic": "parking",
+  "type": "mc",
+  "q": "A continuous yellow line along the kerb means...",
+  "options": [
+   "No parking only",
+   "No stopping",
+   "Loading only"
+  ],
+  "answer": 1,
+  "explain": "Along a continuous yellow line you may not stop (wait).",
+  "sign": null,
+  "id": "q72"
+ },
+ {
+  "topic": "parking",
+  "type": "mc",
+  "q": "Outside built-up areas, may you park on the carriageway of a priority road?",
+  "options": [
+   "Yes",
+   "No",
+   "Only at night"
+  ],
+  "answer": 1,
+  "explain": "Parking on the carriageway of a priority road outside built-up areas is forbidden.",
+  "sign": null,
+  "id": "q73"
+ },
+ {
+  "topic": "parking",
+  "type": "mc",
+  "q": "What does this sign mean?",
+  "options": [
+   "No parking",
+   "No stopping",
+   "Parking"
+  ],
+  "answer": 1,
+  "explain": "Two red slashes on blue: no stopping.",
+  "sign": "nostopping",
+  "id": "q74"
+ },
+ {
+  "topic": "parking",
+  "type": "mc",
+  "q": "What does this sign mean?",
+  "options": [
+   "No parking",
+   "No stopping",
+   "End of parking zone"
+  ],
+  "answer": 0,
+  "explain": "One red slash on blue: no parking.",
+  "sign": "noparking",
+  "id": "q75"
+ },
+ {
+  "topic": "parking",
+  "type": "yesno",
+  "q": "Under a 'no parking' sign, may you stop to let someone get out?",
+  "answer": 1,
+  "explain": "Stopping to let people in or out, or to load/unload directly, is not parking.",
+  "sign": "noparking",
+  "id": "q76"
+ },
+ {
+  "topic": "motorways",
+  "type": "mc",
+  "q": "Which vehicles may use a motorway?",
+  "options": [
+   "Any vehicle",
+   "Vehicles that can go faster than 60 km/h",
+   "Only cars"
+  ],
+  "answer": 1,
+  "explain": "Motorways may only be used by vehicles capable of more than 60 km/h.",
+  "sign": null,
+  "id": "q77"
+ },
+ {
+  "topic": "motorways",
+  "type": "yesno",
+  "q": "You missed your exit. May you reverse carefully on the hard shoulder?",
+  "answer": 0,
+  "explain": "Reversing and U-turns are forbidden on motorways and expressways.",
+  "sign": null,
+  "id": "q78"
+ },
+ {
+  "topic": "motorways",
+  "type": "mc",
+  "q": "When may you use the hard shoulder?",
+  "options": [
+   "When there is a queue",
+   "Only in an emergency",
+   "To overtake slow traffic"
+  ],
+  "answer": 1,
+  "explain": "The hard shoulder is for emergencies only.",
+  "sign": null,
+  "id": "q79"
+ },
+ {
+  "topic": "motorways",
+  "type": "mc",
+  "q": "Joining from the acceleration lane, who goes first?",
+  "options": [
+   "You",
+   "Traffic on the motorway",
+   "Whoever is faster"
+  ],
+  "answer": 1,
+  "explain": "Merging is a special manoeuvre: traffic on the main carriageway goes first.",
+  "sign": null,
+  "id": "q80"
+ },
+ {
+  "topic": "motorways",
+  "type": "mc",
+  "q": "A red cross is shown above your lane. What does it mean?",
+  "options": [
+   "Slow down to 50",
+   "You may not use this lane",
+   "Accident ahead, keep going"
+  ],
+  "answer": 1,
+  "explain": "Red cross: the lane must not be used. Leave it in good time.",
+  "sign": null,
+  "id": "q81"
+ },
+ {
+  "topic": "motorways",
+  "type": "mc",
+  "q": "A white diagonal arrow above your lane means...",
+  "options": [
+   "Lane open",
+   "A red cross follows: move over",
+   "Exit only"
+  ],
+  "answer": 1,
+  "explain": "The white arrow is an early warning that a red cross follows.",
+  "sign": null,
+  "id": "q82"
+ },
+ {
+  "topic": "motorways",
+  "type": "mc",
+  "q": "On a motorway with three lanes, which lanes may a lorry use?",
+  "options": [
+   "All lanes",
+   "The two right-hand lanes",
+   "Only the right-hand lane"
+  ],
+  "answer": 1,
+  "explain": "Goods vehicles and combinations longer than 7 m keep to the two right-hand lanes (except when changing lanes).",
+  "sign": null,
+  "id": "q83"
+ },
+ {
+  "topic": "motorways",
+  "type": "mc",
+  "q": "When should you slow down to leave a motorway?",
+  "options": [
+   "On the main carriageway before the exit",
+   "After moving onto the deceleration lane",
+   "Doesn't matter"
+  ],
+  "answer": 1,
+  "explain": "Keep your speed until you are on the deceleration lane so traffic behind you isn't held up.",
+  "sign": null,
+  "id": "q84"
+ },
+ {
+  "topic": "lights",
+  "type": "number",
+  "q": "Below what visibility (in metres) may you use the rear fog light in fog?",
+  "answer": 50,
+  "unit": "m",
+  "explain": "Rear fog light: only when fog or snowfall limits visibility to less than 50 m.",
+  "sign": null,
+  "id": "q85"
+ },
+ {
+  "topic": "lights",
+  "type": "yesno",
+  "q": "May you use the rear fog light in heavy rain?",
+  "answer": 0,
+  "explain": "Not in rain - it dazzles traffic behind you.",
+  "sign": null,
+  "id": "q86"
+ },
+ {
+  "topic": "lights",
+  "type": "mc",
+  "q": "When must you use dipped headlights?",
+  "options": [
+   "Only in tunnels",
+   "At night and in daytime with seriously reduced visibility",
+   "Always, day and night"
+  ],
+  "answer": 1,
+  "explain": "Art. 32: at night, and during the day when visibility is seriously restricted.",
+  "sign": null,
+  "id": "q87"
+ },
+ {
+  "topic": "lights",
+  "type": "mc",
+  "q": "When may you NOT use main beam (full beam) at night?",
+  "options": [
+   "On an empty road",
+   "When there is oncoming traffic",
+   "Outside built-up areas"
+  ],
+  "answer": 1,
+  "explain": "Not with oncoming traffic, and not when driving closely behind another vehicle.",
+  "sign": null,
+  "id": "q88"
+ },
+ {
+  "topic": "lights",
+  "type": "mc",
+  "q": "When may you use your horn?",
+  "options": [
+   "To greet a friend",
+   "To warn of danger",
+   "To hurry a slow driver"
+  ],
+  "answer": 1,
+  "explain": "Horn and headlight flash only to warn of danger.",
+  "sign": null,
+  "id": "q89"
+ },
+ {
+  "topic": "lights",
+  "type": "yesno",
+  "q": "Are front fog lights allowed in rain that seriously reduces visibility?",
+  "answer": 1,
+  "explain": "Front fog lights may be used in fog, snowfall or rain that seriously restricts visibility.",
+  "sign": null,
+  "id": "q90"
+ },
+ {
+  "topic": "special",
+  "type": "mc",
+  "q": "A pedestrian waits at a zebra crossing. What do you do?",
+  "options": [
+   "Drive on, they are not crossing yet",
+   "Give way",
+   "Sound your horn"
+  ],
+  "answer": 1,
+  "explain": "You give way to pedestrians who are crossing or are waiting to cross.",
+  "sign": "zebrasign",
+  "id": "q91"
+ },
+ {
+  "topic": "special",
+  "type": "mc",
+  "q": "The level-crossing lights flash red but the barriers are still up. What do you do?",
+  "options": [
+   "Cross quickly",
+   "Stop",
+   "Slow down and cross"
+  ],
+  "answer": 1,
+  "explain": "Flashing red lights mean stop. Rail vehicles always go first.",
+  "sign": "gates",
+  "id": "q92"
+ },
+ {
+  "topic": "special",
+  "type": "yesno",
+  "q": "May you drive onto a level crossing when the traffic beyond it is queuing?",
+  "answer": 0,
+  "explain": "Only drive onto a crossing when the road beyond is clear and you can cross it completely.",
+  "sign": null,
+  "id": "q93"
+ },
+ {
+  "topic": "special",
+  "type": "mc",
+  "q": "Inside a built-up area, a bus at a stop signals it wants to pull away. What do you do?",
+  "options": [
+   "Keep going",
+   "Give it the chance to pull away",
+   "Overtake quickly"
+  ],
+  "answer": 1,
+  "explain": "Inside built-up areas you give buses the opportunity to pull away from a stop.",
+  "sign": null,
+  "id": "q94"
+ },
+ {
+  "topic": "special",
+  "type": "mc",
+  "q": "Your car aquaplanes. What should you do?",
+  "options": [
+   "Brake hard",
+   "Ease off the accelerator and keep the wheel straight",
+   "Steer sharply"
+  ],
+  "answer": 1,
+  "explain": "Take your foot off the accelerator, hold the steering wheel straight and don't brake hard.",
+  "sign": null,
+  "id": "q95"
+ },
+ {
+  "topic": "special",
+  "type": "mc",
+  "q": "The light turns amber just as you approach. You can stop safely. What do you do?",
+  "options": [
+   "Accelerate",
+   "Stop",
+   "Sound your horn"
+  ],
+  "answer": 1,
+  "explain": "Amber means stop, unless you can no longer stop safely.",
+  "sign": null,
+  "id": "q96"
+ },
+ {
+  "topic": "special",
+  "type": "mc",
+  "q": "What does this sign warn you about?",
+  "options": [
+   "Slippery road",
+   "Road works",
+   "Car wash"
+  ],
+  "answer": 0,
+  "explain": "",
+  "sign": "slippery",
+  "id": "q97"
+ },
+ {
+  "topic": "special",
+  "type": "mc",
+  "q": "What does this sign warn you about?",
+  "options": [
+   "Level crossing with barriers",
+   "Level crossing without barriers",
+   "Tram crossing"
+  ],
+  "answer": 1,
+  "explain": "",
+  "sign": "nogates",
+  "id": "q98"
+ },
+ {
+  "topic": "vehicle",
+  "type": "number",
+  "q": "Minimum legal tyre tread depth (mm)?",
+  "answer": 1.6,
+  "unit": "mm",
+  "explain": "The legal minimum tread depth for car tyres is 1.6 mm (summer and winter tyres).",
+  "sign": null,
+  "id": "q99"
+ },
+ {
+  "topic": "vehicle",
+  "type": "number",
+  "q": "Children shorter than how many metres must use a child restraint? (e.g. 1.35)",
+  "answer": 1.35,
+  "unit": "m",
+  "explain": "Passengers under 18 and shorter than 1.35 m must use a suitable child restraint.",
+  "sign": null,
+  "id": "q100"
+ },
+ {
+  "topic": "vehicle",
+  "type": "yesno",
+  "q": "Must passengers in the back seat wear seat belts?",
+  "answer": 1,
+  "explain": "Drivers and passengers must use the seat belts available to them.",
+  "sign": null,
+  "id": "q101"
+ },
+ {
+  "topic": "vehicle",
+  "type": "yesno",
+  "q": "Is a heavy load sliding freely in the boot a danger in a crash?",
+  "answer": 1,
+  "explain": "Unsecured load can fly forward in a collision. Secure it.",
+  "sign": null,
+  "id": "q102"
+ },
+ {
+  "topic": "adas",
+  "type": "mc",
+  "q": "Your car has lane-keeping assist. Who is responsible for staying in the lane?",
+  "options": [
+   "The car",
+   "You, the driver",
+   "The manufacturer"
+  ],
+  "answer": 1,
+  "explain": "Assistance systems help, but you remain responsible.",
+  "sign": null,
+  "id": "q103"
+ },
+ {
+  "topic": "adas",
+  "type": "mc",
+  "q": "What can stop a camera-based assistance system from working?",
+  "options": [
+   "Dirt or snow on the sensor",
+   "Driving in daylight",
+   "A full tank"
+  ],
+  "answer": 0,
+  "explain": "Dirt, snow, heavy rain, fog and low sun can disable sensors and cameras.",
+  "sign": null,
+  "id": "q104"
+ },
+ {
+  "topic": "adas",
+  "type": "mc",
+  "q": "What does ABS do?",
+  "options": [
+   "Keeps a set speed",
+   "Stops wheels locking so you can still steer while braking",
+   "Warns about speed limits"
+  ],
+  "answer": 1,
+  "explain": "ABS prevents the wheels from locking under hard braking, so you can still steer.",
+  "sign": null,
+  "id": "q105"
+ },
+ {
+  "topic": "adas",
+  "type": "mc",
+  "q": "Intelligent speed assistance shows 80, but the sign says 60. Which limit applies?",
+  "options": [
+   "80",
+   "60",
+   "The average, 70"
+  ],
+  "answer": 1,
+  "explain": "The signs on the road are what count; systems can read limits wrongly.",
+  "sign": null,
+  "id": "q106"
+ },
+ {
+  "topic": "adas",
+  "type": "yesno",
+  "q": "Can adaptive cruise control react late to a stationary car ahead?",
+  "answer": 1,
+  "explain": "Many systems struggle with stationary objects and cars cutting in. Stay alert.",
+  "sign": null,
+  "id": "q107"
+ },
+ {
+  "topic": "environment",
+  "type": "yesno",
+  "q": "You caused minor damage to a parked car. May you drive away without leaving your details?",
+  "answer": 0,
+  "explain": "Leaving the scene of an accident with damage or injury, without giving your identity, is a crime (Art. 7 Road Traffic Act).",
+  "sign": null,
+  "id": "q108"
+ },
+ {
+  "topic": "environment",
+  "type": "mc",
+  "q": "Which driving style saves the most fuel?",
+  "options": [
+   "Hard acceleration, late braking",
+   "Smooth driving, shifting up early",
+   "Driving in low gears"
+  ],
+  "answer": 1,
+  "explain": "Anticipate, shift up early and drive at low revs.",
+  "sign": null,
+  "id": "q109"
+ },
+ {
+  "topic": "environment",
+  "type": "yesno",
+  "q": "Does a roof rack you are not using increase fuel consumption?",
+  "answer": 1,
+  "explain": "Extra air resistance costs fuel; remove it when not needed.",
+  "sign": null,
+  "id": "q110"
+ }
+]
