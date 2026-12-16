@@ -5,6 +5,7 @@ import android.graphics.Typeface
 import androidx.compose.foundation.Canvas
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
@@ -209,7 +210,7 @@ private fun ringPos(g: Geo, a: Float): Pair<Offset, Float> {
  */
 @Composable
 fun SceneView(scene: Scene, approach: Float, play: Float, modifier: Modifier = Modifier, highlight: Set<String> = emptySet()) {
-    Canvas(modifier) {
+    Canvas(modifier.clipToBounds()) {
         val w = size.minDimension
         val g = Geo(w, scene.kind)
         drawRoads(scene, g)
@@ -297,7 +298,7 @@ private fun DrawScope.drawRoads(scene: Scene, g: Geo) {
                     val s = g.h / n * 0.42f
                     val p1 = base + right * s
                     val p2 = base - right * s
-                    val tip = base - d * (s * 1.8f)
+                    val tip = base + d * (s * 1.8f)   // points at the driver who must give way
                     moveTo(p1.x, p1.y); lineTo(tip.x, tip.y); lineTo(p2.x, p2.y); close()
                 }
                 drawPath(tri, MARK)
@@ -355,7 +356,7 @@ private fun DrawScope.drawRoadUser(v: Vehicle, idx: Int, p: Offset, angle: Float
         }
     }
     // label bubble
-    val lp = p + Offset(0f, -w * 0.065f)
+    val lp = p + if (v.type == "bike") Offset(w * 0.05f, -w * 0.04f) else Offset(0f, -w * 0.065f)
     drawCircle(Color.White, w * 0.03f, lp)
     drawCircle(if (v.type == "me") ME else Color(0xFF333333), w * 0.03f, lp, style = Stroke(w * 0.004f))
     drawIntoCanvas { c ->
